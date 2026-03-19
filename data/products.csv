@@ -1,0 +1,51 @@
+product_id,product_name,category,unit_cost,holding_cost_per_unit,order_cost,lead_time_days,reorder_point,safety_stock
+P0001,Product_1,Home & Garden,128.1,5.83,36.36,1,433,114
+P0002,Product_2,Sports,344.8,4.14,69.44,2,441,118
+P0003,Product_3,Food & Beverages,308.9,9.73,68.2,1,184,135
+P0004,Product_4,Sports,418.27,8.56,146.85,14,244,179
+P0005,Product_5,Sports,94.95,7.36,149.65,12,450,180
+P0006,Product_6,Clothing,201.62,2.74,50.92,5,177,86
+P0007,Product_7,Food & Beverages,99.3,2.93,199.6,5,82,147
+P0008,Product_8,Food & Beverages,380.13,0.88,71.69,11,225,37
+P0009,Product_9,Food & Beverages,218.33,7.25,195.91,7,492,44
+P0010,Product_10,Sports,111.89,1.55,96.93,9,420,73
+P0011,Product_11,Home & Garden,288.17,4.67,30.78,9,424,77
+P0012,Product_12,Food & Beverages,25.34,2.42,85.39,3,71,86
+P0013,Product_13,Sports,422.72,9.01,136.01,3,287,123
+P0014,Product_14,Clothing,230.38,5.02,144.12,3,207,193
+P0015,Product_15,Home & Garden,203.62,5.85,117.91,4,87,43
+P0016,Product_16,Clothing,464.06,7.11,103.36,8,279,133
+P0017,Product_17,Home & Garden,366.36,1.82,121.76,6,414,51
+P0018,Product_18,Sports,170.0,6.24,128.72,8,100,194
+P0019,Product_19,Electronics,289.52,5.63,39.15,1,487,105
+P0020,Product_20,Home & Garden,265.21,2.43,89.69,8,313,170
+P0021,Product_21,Clothing,480.97,9.46,67.38,4,332,146
+P0022,Product_22,Sports,423.82,6.19,165.55,11,76,174
+P0023,Product_23,Home & Garden,376.19,7.1,107.3,1,275,149
+P0024,Product_24,Electronics,274.45,8.86,197.1,8,326,36
+P0025,Product_25,Electronics,297.51,6.43,94.79,4,335,123
+P0026,Product_26,Food & Beverages,482.98,3.31,167.88,6,146,180
+P0027,Product_27,Food & Beverages,307.45,1.5,164.71,8,333,156
+P0028,Product_28,Clothing,145.24,4.84,51.38,4,416,62
+P0029,Product_29,Home & Garden,155.17,2.58,113.93,14,497,195
+P0030,Product_30,Home & Garden,90.98,4.46,146.77,3,366,58
+P0031,Product_31,Food & Beverages,17.66,8.89,175.21,14,353,189
+P0032,Product_32,Home & Garden,217.47,3.58,82.04,9,196,45
+P0033,Product_33,Home & Garden,203.49,1.66,63.54,3,53,118
+P0034,Product_34,Electronics,153.81,3.88,149.45,9,84,69
+P0035,Product_35,Food & Beverages,16.9,9.11,166.66,13,241,172
+P0036,Product_36,Sports,107.43,3.09,86.02,2,98,171
+P0037,Product_37,Food & Beverages,358.56,6.65,41.83,14,66,32
+P0038,Product_38,Sports,397.19,0.5,189.59,2,221,79
+P0039,Product_39,Electronics,306.92,3.85,94.58,2,269,154
+P0040,Product_40,Clothing,463.89,3.4,115.61,6,207,76
+P0041,Product_41,Home & Garden,329.03,2.06,171.6,3,95,55
+P0042,Product_42,Electronics,458.33,5.57,143.25,13,422,192
+P0043,Product_43,Home & Garden,426.52,5.11,153.66,9,55,39
+P0044,Product_44,Clothing,230.23,7.08,61.59,4,148,84
+P0045,Product_45,Clothing,56.75,3.06,119.75,1,429,27
+P0046,Product_46,Electronics,191.7,2.82,146.76,4,282,163
+P0047,Product_47,Clothing,337.73,2.1,65.0,1,86,161
+P0048,Product_48,Sports,336.3,2.58,55.62,14,329,134
+P0049,Product_49,Clothing,299.74,5.8,196.88,5,398,162
+P0050,Product_50,Home & Garden,144.61,4.34,115.41,4,351,111
